@@ -25,8 +25,20 @@ Este es un proyecto de una OS basado en Arch Linux, que busca ser una opción ma
 
 ---
 
+<h3>Accesos rapidos</h3>
+
+* 🚀 [Guía de Instalación](Guía-de-Instalación) — Requisitos del sistema y pasos para instalar la ISO.
+* 📥 [Instalación del sistema](Instalación-del-sistema) — Aquí se detalla el proceso de instalación y algunas opciones de arreglo del sistema si la instalación falla.
+* 🛠️ [Guía de Compilación](Guía-de-Compilación) — Cómo construir tu propia ISO personalizada usando las herramientas del repositorio.
+
+* ⚠️📥 [¿Qué hacer despues de la instalación?](¿-Qué-hacer-después-de-la-instalación-?) — Aquí se detalla el proceso post-instalación del sistema, que hacer y como familiarizarse con el sistema y el entorno de escritorio.
+* 🥀 [Posibles problemas](Posibles-problemas) — Posibles problemas que puedan surgir luego de instalari la el sistema o intentar flashear la ISO en un USB.
+* 🔨 [Pasos para arreglar posibles bugs post instalación](Pasos-para-arreglar-posibles-bugs-post-instalación) — En esta sección se detalla muy bien el cómo arreglar cieertos bugs o fallas post instalación del sistema.
+
+---
+
 <h3 align="center">¿Quiere café?</h3>
 
-¡Enhorabuena! haz encontrado el primer punto de descanoso de la wiki, ¿gustas de un café?
+¡Enhorabuena! haz encontrado el punto de descanoso de la wiki, ¿gustas de un café?
 
 <img width="194" height="259" alt="café_" src="https://github.com/user-attachments/assets/fc680149-af27-412c-97bb-2a1d592b4aa0" />

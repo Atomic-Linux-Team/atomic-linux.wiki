@@ -1,4 +1,4 @@
-# ⚛️ Bienvenido a la Wiki de Atomic Linux
+# ⚛️ Bienvenido a la Wiki del Atomic-Linux Project
 
 ¡Gracias por visitar la documentación oficial del proyecto! Aquí encontrarás toda la información técnica necesaria para instalar, configurar y contribuir al desarrollo de esta distribución personalizada.
 

@@ -32,7 +32,7 @@ Este es un proyecto de una OS basado en Arch Linux, que busca ser una opción ma
 * 🛠️ [Guía de Compilación](Guía-de-Compilación) — Cómo construir tu propia ISO personalizada usando las herramientas del repositorio.
 
 * ⚠️📥 [¿Qué hacer despues de la instalación?](¿-Qué-hacer-después-de-la-instalación-?) — Aquí se detalla el proceso post-instalación del sistema, que hacer y como familiarizarse con el sistema y el entorno de escritorio.
-* 🥀 [Posibles problemas](Posibles-problemas) — Posibles problemas que puedan surgir luego de instalari la el sistema o intentar flashear la ISO en un USB.
+* 🥀 [Posibles problemas](Posibles-problemas) — Posibles problemas que puedan surgir luego de instalar el sistema o intentar flashear la ISO en un USB.
 * 🔨 [Pasos para arreglar posibles bugs post instalación](Pasos-para-arreglar-posibles-bugs-post-instalación) — En esta sección se detalla muy bien el cómo arreglar cieertos bugs o fallas post instalación del sistema.
 
 ---

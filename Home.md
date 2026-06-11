@@ -21,5 +21,5 @@ Este apartado está enfocado a ser algo así como una introduicción o Índice d
 Utiliza el menú de la derecha o haz clic en los siguientes enlaces para empezar:
 
 * 🚀 [Guía de Instalación](Guía-de-Instalación) — Requisitos del sistema y pasos para instalar la ISO.
-* 🧠 [Guía del Entorno Visual](Guía-del-Entorno-Visual) — Atajos de teclado, gestión de ventanas con Hyprland y personalización de Brain_Shell.
+* 📥 [Instalación del sistema](Instalación-del-sistema) — Aquí se detalla el proceso de instalación y algunas opciones de arreglo del sistema si la instalación falla.
 * 🛠️ [Guía de Compilación](Guía-de-Compilación) — Cómo construir tu propia ISO personalizada usando las herramientas del repositorio.

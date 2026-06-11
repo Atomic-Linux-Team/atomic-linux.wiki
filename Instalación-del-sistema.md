@@ -42,4 +42,8 @@ Este modulo es simple y a la vez critico, es el ultimo paso, la "red de segurida
 
 <h3 align="center">Instalación Terminada<h3>
 
-Una vez que la barra de progresollegue al 100% te va a pedir reiniciar, una vez que reinicies y veas que la pantalla está negra, quita el USB y espera a que inicie sistema, si arranca y ves pantalla de login: BIEN, lo lograste, solo introduce tu contraseña y entra al escritorio, si NO arranca y te manda a BIOS/UEFI con las palabras "No hay dispositivo de arranque", hay dos opciones, 1- El scriptdde calamares para montar las particiones finales no funcionó y te toca montarlas de forma manual (lo que voy a describir en otra seccion de esta Wiki) o 2-directamente el sistema no se instaló bien o se corrompió algo durante la instalación por algun problema de conección con internet o incompatibilidad, si sí arranca pero no inicia regreeter pues... Alt + Crtl + F3 y entras en modo Tty3, desde ahí logueate y ejecuta hyprland manualmente con -start-hyprland- y arreglas el error de greetd desde ahí.
+Una vez que la barra de progresollegue al 100% te va a pedir reiniciar, una vez que reinicies y veas que la pantalla está negra, quita el USB y espera a que inicie sistema, si arranca y ves pantalla de login: BIEN, lo lograste, solo introduce tu contraseña y entra al escritorio.
+
+Si NO arranca y te manda a BIOS/UEFI con las palabras "No hay dispositivo de arranque", hay dos opciones, 1- El scriptdde calamares para montar las particiones finales no funcionó y te toca montarlas de forma manual (lo que voy a describir en otra seccion de esta Wiki) o 2-directamente el sistema no se instaló bien o se corrompió algo durante la instalación por algun problema de conección con internet o incompatibilidad.
+
+Si sí arranca pero no inicia regreeter pues... Alt + Crtl + F3 y entras en modo Tty3, desde ahí logueate y ejecuta hyprland manualmente con -start-hyprland- y arreglas el error de greetd desde ahí.

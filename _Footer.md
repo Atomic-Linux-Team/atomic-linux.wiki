@@ -40,5 +40,6 @@ Este es un proyecto de una OS basado en Arch Linux, que busca ser una opción ma
 <h3 align="center">¿Quiere café?</h3>
 
 ¡Enhorabuena! haz encontrado el punto de descanoso de la wiki, ¿gustas de un café?
-
+<p align="center">
 <img width="194" height="259" alt="café_" src="https://github.com/user-attachments/assets/fc680149-af27-412c-97bb-2a1d592b4aa0" />
+</p>

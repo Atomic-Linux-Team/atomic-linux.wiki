@@ -46,4 +46,16 @@ Una vez que la barra de progresollegue al 100% te va a pedir reiniciar, una vez 
 
 Si NO arranca y te manda a BIOS/UEFI con las palabras "No hay dispositivo de arranque", hay dos opciones, 1- El scriptdde calamares para montar las particiones finales no funcionó y te toca montarlas de forma manual (lo que voy a describir en otra seccion de esta Wiki) o 2-directamente el sistema no se instaló bien o se corrompió algo durante la instalación por algun problema de conección con internet o incompatibilidad.
 
-Si sí arranca pero no inicia regreeter pues... Alt + Crtl + F3 y entras en modo Tty3, desde ahí logueate y ejecuta hyprland manualmente con -start-hyprland- y arreglas el error de greetd desde ahí.
+Si sí arranca pero no inicia regreeter pues... Alt + Crtl + F3 y entras en modo Tty3, desde ahí logueate y ejecuta hyprland manualmente con el siguiente comando.
+```bash
+
+start-hyprland
+
+```
+Una vez dentro de Hyprland, puedes buscar en los logs de booteo con el siguiente comando.
+```bash
+
+journalctl -b
+
+```
+Y ver que exactamente falló, no daré mas detalles ya que eso va en otra sección así que así se queda, jijijijiji

@@ -8,7 +8,7 @@ Aquí iniciamos con terreno peligroso, bueno, todavía no del todo así que buen
 
 <h3>¿Dónde bajár la ISO?</h3>
 
-Todavía no tengo un sitio oficial donde subir las ISOs creadas, por ahora las estoy subiendo a https://archive.org/details/atomic-linux-2026.06.03-x86_64 , sí, ya se, algo generico pero es lo que tenemos hasta que me consiga un host propio o SourceForge se deje amanzar,jajajajaja, pero OJO, estas ISOs son viejas y posiblemente presenten bugs, no e podido suber las mas recientes por temas personales y de tiempo, así que posiblemente lo haga en 1 o 2 horas despues de que lanze esta commit.
+Todavía no tengo un sitio oficial donde subir las ISOs creadas, por ahora las estoy subiendo a https://archive.org/details/atomic-linux-2026.06.03-x86_64 , sí, ya se, algo generico pero es lo que tenemos hasta que me consiga un host propio o SourceForge se deje amanzar,jajajajaja, ACTUALIZACIÓN, ya lanzé la nueva versión de la ISO, la mas reciente, pero puede llegar a tener bugs, no bootear o no ser reconocida, tampoco tiene las firmas de Microsoft así que capaz el Secure Boot moleste un poco.
 
 ---
 

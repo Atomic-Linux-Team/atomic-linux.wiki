@@ -15,7 +15,7 @@
 
 <h3>Licencia</h3>
 
-La licencia aplicada a este proyecto es la **GLP-v3.0** (General Public Licence v3), puedes modificarlo, reconstruirlo o repararlo y distribuirlo, ya sea de forma paga (sin ser software cerrado, el codigo debe ser abierto y visible para cualquier otra persona) o gratuita, pero siempre debe mantener esta misma licencia.
+La licencia aplicada a este proyecto es la **AGLP-v3.0** (General Public Licence v3), puedes modificarlo, reconstruirlo o repararlo y distribuirlo, ya sea de forma paga (sin ser software cerrado, el codigo debe ser abierto y visible para cualquier otra persona) o gratuita, pero siempre debe mantener esta misma licencia.
 
 ---
 
